@@ -22,4 +22,4 @@ Questo file definisce il contesto e le regole operative per lavorare sul progett
 1. **Procedere per fasi:** confrontarsi prima sulle scelte architetturali e mantenere separati progettazione, implementazione base, concorrenza e ottimizzazione.
 2. **Correttezza prima di tutto:** nessun posto deve poter risultare assegnato a più di un utente; verificare sempre le invarianti a fine esecuzione.
 3. **Niente codice bloccante durante attese simulate:** i lock sulle strutture condivise devono coprire solo le transizioni atomiche di stato, mai i tempi di attesa/pagamento simulati.
-4. **Documentazione allineata:** aggiornare `docs/` e `prompts/` man mano che si completano le fasi.
+4. **Documentazione allineata:** aggiornare `docs/` e `prompts/` man mano che si completano le fasi, salvando i prompt ricevuti dall'utente testualmente (verbatim) in `prompts/user-prompts.md`.
